@@ -28,3 +28,17 @@ Incertidumbre	Simulación Monte Carlo con numpy	Da una distribución de costos c
 Monitoreo	Cartas de control Shewhart	Detecta cuándo los residuos indican que hay que reentrenar
 Agente de IA	SDK de anthropic con tool use, streamlit	Permite consultar resultados y combinarlos con contexto de mercado
 Plataforma	Databricks, Delta, MLflow	Ejecución, almacenamiento por capas y registro de experimentos.
+
+gestion-de-costos-operativos/
+├── README.md
+├── informe/                  # Informe con los títulos solicitados
+├── notebooks/
+│   ├── 01_eda.py
+│   ├── 02_seleccion_variables.py
+│   ├── 03_modelo_pronostico.py
+│   ├── 04_montecarlo.py
+│   └── 05_agente.py
+├── src/                      # Funciones reutilizables
+├── arquitectura/             # Diagrama de la arquitectura en la nube
+├── requirements.txt
+└── .gitignore
