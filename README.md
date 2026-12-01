@@ -85,9 +85,6 @@ Propuesta en AWS con Databricks como núcleo: los CSV entran a S3, un job mensua
 
 Es un diseño y no un despliegue: no se creó infraestructura ni se estimó costo. El diagrama y la tabla de equivalencias con Azure y GCP están en `arquitectura/`.
 
-## Agente de IA (extra, fuera de la arquitectura)
-
-El notebook incluye un agente con el SDK de Anthropic que consulta las tablas de resultados, calcula escenarios y puede buscar contexto de mercado. Toda cifra sale de las tablas, no del modelo de lenguaje. La llave de la API se guarda en Databricks Secrets y nunca en el código. Queda como complemento, no forma parte de la arquitectura propuesta.
 
 ## Estructura del repositorio
 
@@ -96,9 +93,8 @@ gestion-de-costos-operativos/
 ├── README.md
 ├── informe/                  # Informe con los títulos solicitados
 ├── notebooks/
-│   └── Unión_de_datos_operativos # Unión de las tablas (vista gco.precios_unificados)
+│   └── Unión_de_datos_operativos.sql # Unión de las tablas (vista gco.precios_unificados)
 │   └── gestion_costos_operativos.ipynb   # Análisis completo, de los datos al agente
-├── sql/                      # Unión de las tablas (vista gco.precios_unificados)
 ├── arquitectura/             # Diagrama de la arquitectura en la nube
 ├── requirements.txt
 └── .gitignore
