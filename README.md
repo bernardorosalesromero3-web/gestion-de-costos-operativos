@@ -96,6 +96,7 @@ gestion-de-costos-operativos/
 ├── README.md
 ├── informe/                  # Informe con los títulos solicitados
 ├── notebooks/
+│   └── Unión_de_datos_operativos # Unión de las tablas (vista gco.precios_unificados)
 │   └── gestion_costos_operativos.ipynb   # Análisis completo, de los datos al agente
 ├── sql/                      # Unión de las tablas (vista gco.precios_unificados)
 ├── arquitectura/             # Diagrama de la arquitectura en la nube
