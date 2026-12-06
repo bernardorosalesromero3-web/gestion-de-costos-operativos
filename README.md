@@ -1,8 +1,5 @@
 # Gestión de costos operativos en un proyecto de construcción
 
-Prueba técnica de Ciencia de Datos. El objetivo es entender si los precios de algunas materias primas explican el costo de adquisición de dos tipos de equipos de construcción, y usar lo que se encuentre para proyectar esos costos en los meses del proyecto, con su rango de incertidumbre.
-
-Es un proyecto en construcción. Soy científico de datos para los negocios en etapa inicial de carrera, así que dejo explícito qué hice, por qué lo hice y qué limitaciones tiene. Cualquier comentario o corrección es bienvenido.
 
 ## Planteamiento del caso
 
